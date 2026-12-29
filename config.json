@@ -1,0 +1,8 @@
+{
+  "chunk_size": 256,
+  "chunk_overlap": 32,
+  "search": {"search_type": "similarity", "k": 15},
+  "top_n": 2,
+  "model": "gpt-6-luna",
+  "max_tokens": 2000
+}
